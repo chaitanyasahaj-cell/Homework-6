@@ -1,0 +1,9 @@
+items = set()
+while True:
+    Value = input("Enter something: ")
+    if Value == str(-1):
+        break
+    items.add(Value)
+    
+print(items)
+print(len(items))
